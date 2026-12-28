@@ -1,0 +1,17 @@
+runtime/
+Встречи/
+Результаты/
+*.log
+*.sqlite*
+*.video
+*.env*
+*.pem
+*.key
+__pycache__/
+.vercel/
+dist/
+node_modules/
+*.zip
+*.local
+*.pyc
+data/
